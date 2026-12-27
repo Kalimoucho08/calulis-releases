@@ -10,30 +10,39 @@ Suivi des élèves, adultes, réunions, emplois du temps, statistiques.
 `manifest.json`** par `scripts/generer-page-telechargement.py` (dépôt principal), jamais écrite à la
 main : elle ne peut pas annoncer une autre version que celle que le lanceur installe.
 
-**Dernière version : v1.17** (lanceur **1.0.17**, inchangé)
+**Dernière version : v1.31** (lanceur **1.0.20**, inchangé)
 
-[Télécharger Calulis v1.17](https://e.pcloud.link/publink/show?code=XZ1k5X7ZgmDTz8t8RIFDpSyc7dHDQB3hOAMk) (~228 Mo, portable)
+[Télécharger Calulis v1.31](https://e.pcloud.link/publink/show?code=XZ7Kb57ZPDFEerX5jMHX5ObUdgWdshzeeXlQjpFY4p1oY1unxNfz) (~230 Mo, portable)
 
-Nouveautés de la 1.17 — **l'impression est refaite** :
+Nouveautés de la 1.31 — **une mise à jour de fiabilité** :
 
-- **Un seul écran « Impression »** : réglages à gauche, aperçu A4 à droite, régénéré à chaque
-  changement. Sept documents, dix sorties.
-- **Les PDF gardent les couleurs de l'écran**, vue adulte comprise (elle sortait en noir et blanc).
-- **Chaque document a ses propres réglages, enregistrés** : bandeaux haut et bas (cases + texte
-  libre), marges, orientation, numéros de page, « tenir sur une page ».
-- **Les statistiques s'enchaînent** (2–3 blocs par page, ou un par page), avec l'orientation
-  décidée par bloc (large = paysage).
-- **Des noms de fichiers clairs** : `calulis-document-détail-semaine-date.pdf`.
-- **Corrections** : « Imprimer » ne peut plus sortir le document précédent, la liste des élèves
-  tient dans la page, et un adulte co-animé retrouve tous ses créneaux.
-- **Correction — événements modèles** : créer un événement en laissant cochée la case « Événement
-  modèle » fonctionne de nouveau, et la base de démonstration s'importe entièrement. Un modèle
-  n'appartient à aucune année scolaire ; la base l'accepte désormais (schéma 9).
+- **Fiche élève** : « Enregistrer » ne vide plus les AESH, prises en charge, représentants et groupes
+  des onglets qui n'ont pas été ouverts ; les modifications se font ligne par ligne et gardent leur
+  année.
+- **Sauvegardes** : la date de chaque archive est affichée et « Restaurer » agit sur celle qui a été
+  choisie ; deux archives du même nom ne se confondent plus. Une archive sans document met aussi
+  l'ancien dossier de documents de côté.
+- **Calendrier officiel** : les dates sont lues en heure de Paris (le pont de l'Ascension tombe au
+  bon jour, plus de semaine entière mise en vacances) et un pont, quelle que soit sa durée, reste en
+  jours fériés.
+- **Import CSV des élèves** : accents d'un fichier UTF-8 ou Windows-1252, point-virgule ou virgule,
+  dates JJ/MM/AAAA ; les lignes écartées sont comptées et dites.
+- **Nouvelle année** : la reconduction nomme les élèves qu'elle n'a pas pu inscrire et dit combien.
+- **Champs libres et fiche adulte** : les guillemets ne coupent plus la valeur ; la fiche affiche le
+  texte saisi au lieu de l'exécuter.
+- **Documents** : rattacher un document à un autre élève déplace son fichier avec lui ; supprimer
+  l'ancien élève n'efface plus le document du nouvel élève.
+- **Restauration et base de démonstration** : une note contenant « ; » ne bloque plus l'import ;
+  charger la démo ne laisse plus les tables personnelles de l'ancienne base ; la base de
+  démonstration se charge de nouveau sur une installation neuve.
+- **Migrations et semaines type** : un échec de migration est écrit dans le journal ; les
+  migrations 1.30 restées en attente sont appliquées au démarrage (le schéma reste 11), et
+  appliquer un modèle ou vider le calendrier se fait en une seule transaction.
 
-La base passe au **schéma 9** : une migration automatique rend la colonne des événements modèles
-nullable, sans toucher aux lignes existantes. Le lanceur ne change pas : pas de redémarrage
-supplémentaire. La mise à jour automatique fonctionne depuis la 1.16.3, la 1.16.2, la 1.16.1, la
-1.16, la 1.15.1, la 1.15, la 1.14, la 1.13 ou la 1.12.1.
+La base reste au **schéma 11** : aucune nouvelle migration n'est ajoutée ; les migrations 1.30
+restées en attente sont appliquées au premier démarrage. La mise à jour automatique
+fonctionne depuis la 1.30, la 1.20, la 1.17.1, la 1.17 et la 1.16.3 ; les versions plus anciennes
+reçoivent l'offre de paquet complet.
 
 Depuis la 1.16.3 — **la fenêtre du lanceur ne se ferme plus par accident** :
 
@@ -143,7 +152,7 @@ de s'ouvrir : il cherche votre installation, **copie d'abord** le dossier `runti
 recopie les journaux utiles au diagnostic, puis déplace le lancement automatique dans la sauvegarde.
 Il ne supprime rien, ne désinstalle rien, et ne coupe jamais la base de données.
 
-[⬇️ Télécharger l'outil de sauvegarde (14 Ko)](https://e.pcloud.link/publink/show?code=XZdn0k7ZLRfJIYkWjjB5AzqzuUwPVm09p67k)
+[⬇️ Télécharger l'outil de sauvegarde (14 Ko)](https://e.pcloud.link/publink/show?code=XZdn0k7ZR2AvTGPG2hfxaBQ7uRm0iYrQagdNPCYh8ch53Y4HAVgh)
 
 Un double-clic suffit (une confirmation est demandée avant toute action) ; le dossier de sauvegarde
 s'ouvre sur le Bureau à la fin. Envoyez alors `rapport-secours-calulis.txt`.

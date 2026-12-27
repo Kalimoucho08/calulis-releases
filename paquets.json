@@ -1,6 +1,14 @@
 {
   "paquets": [
     {
+      "version": "1.31",
+      "url": "https://e.pcloud.link/publink/show?code=XZ7Kb57ZPDFEerX5jMHX5ObUdgWdshzeeXlQjpFY4p1oY1unxNfz",
+      "sha256": "fe0d2424b2fd9449d27ec4d78db39c735a3984bce164b8851083d178cc99d833",
+      "taille": 241028102,
+      "date": "2026-12-27",
+      "en_ligne": true
+    },
+    {
       "version": "1.30",
       "url": "https://e.pcloud.link/publink/show?code=XZD5lX7Zdt4Dhk6ogWYEuwmhQ6jM9zTcIdhk",
       "sha256": "fa6b1d918a48e302c5575e6f756ff4e9544e550ca607a78e7f1fdef7c5bd2ccb",

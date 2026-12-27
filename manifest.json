@@ -1,51 +1,63 @@
 {
-  "latestVersion": "1.30",
-  "manifestMirror": "https://e.pcloud.link/publink/show?code=XZC7j77ZNc031KDTpbj02hQIUO9SNYkYXHuy",
+  "latestVersion": "1.31",
+  "manifestMirror": "https://e.pcloud.link/publink/show?code=XZC7j77Zew35SNFG1lpWYD19mB3ixbunOjsaJopQunaqClh6Vkdj",
   "patches": [
     {
+      "from": "1.30",
+      "to": "1.31",
+      "url": "https://raw.githubusercontent.com/Kalimoucho08/calulis-releases/main/patches/patch-1.30-1.31.zip",
+      "mirror": "https://e.pcloud.link/publink/show?code=XZnlb57Z68dpxEbbxVXlUokqJjX3C4K1GVdehy4ozhpKi3pJVWb5",
+      "sha256": "f3fe3974db8316922701f31c809719cd1a51532575fcdd6e4395904c261ab978",
+      "tailleOctets": 1057977,
+      "launcherVersion": "1.0.20",
+      "requiresLauncherUpdate": false,
+      "dbSchemaVersion": 11,
+      "minLauncherVersion": "1.0.19"
+    },
+    {
       "from": "1.20",
-      "to": "1.30",
-      "url": "https://raw.githubusercontent.com/Kalimoucho08/calulis-releases/main/patches/patch-1.20-1.30.zip",
-      "mirror": "https://e.pcloud.link/publink/show?code=XZI5lX7ZyTAlP9b9uYuHf9Ua1BmCMXpCrnp7",
-      "sha256": "f5a1d2724e5df2f3fd54a2dd245704a0db7565656c1775579d540fc4cae6af9a",
-      "tailleOctets": 1812768,
-      "launcherVersion": "1.0.19",
+      "to": "1.31",
+      "url": "https://raw.githubusercontent.com/Kalimoucho08/calulis-releases/main/patches/patch-1.20-1.31.zip",
+      "mirror": "https://e.pcloud.link/publink/show?code=XZ9lb57ZHpgzLbJCvx71WF08EvjkhfzueQ4XRHUkuF8oxId0D3Xu",
+      "sha256": "294b49ad45a5fa1ec1c571a4404f81d688d8ad45ac939e209457494fd71db7b5",
+      "tailleOctets": 1861657,
+      "launcherVersion": "1.0.20",
       "requiresLauncherUpdate": false,
       "dbSchemaVersion": 11,
       "minLauncherVersion": "1.0.19"
     },
     {
       "from": "1.17.1",
-      "to": "1.30",
-      "url": "https://raw.githubusercontent.com/Kalimoucho08/calulis-releases/main/patches/patch-1.17.1-1.30.zip",
-      "mirror": "https://e.pcloud.link/publink/show?code=XZU5lX7ZOqtll5mW850nN2ioMNcdCQteaskV",
-      "sha256": "67c35e33b0be079fa48eb138d4a2a78b79f8a796a3fd6fce276875ffbbce9e22",
-      "tailleOctets": 1927778,
-      "launcherVersion": "1.0.19",
+      "to": "1.31",
+      "url": "https://raw.githubusercontent.com/Kalimoucho08/calulis-releases/main/patches/patch-1.17.1-1.31.zip",
+      "mirror": "https://e.pcloud.link/publink/show?code=XZMlb57Zr2fHmfIgYb7k7tQ0C8Tstm1tVHUwuT5yYYyyqELLEIg8",
+      "sha256": "434fc02441fba8836100fe1a8723e7a76eb4174f645bf0ef941bc6eb392c50cd",
+      "tailleOctets": 1950624,
+      "launcherVersion": "1.0.20",
       "requiresLauncherUpdate": false,
       "dbSchemaVersion": 11,
       "minLauncherVersion": "1.0.19"
     },
     {
       "from": "1.17",
-      "to": "1.30",
-      "url": "https://raw.githubusercontent.com/Kalimoucho08/calulis-releases/main/patches/patch-1.17-1.30.zip",
-      "mirror": "https://e.pcloud.link/publink/show?code=XZO5lX7ZUUr2bBpNAxjNJcQWOMLaCjHVyhpy",
-      "sha256": "8ad66e56c9359240dca8f2ee6f325bac51fe810a457587d9eb5e0b11bdda78f6",
-      "tailleOctets": 1927777,
-      "launcherVersion": "1.0.19",
+      "to": "1.31",
+      "url": "https://raw.githubusercontent.com/Kalimoucho08/calulis-releases/main/patches/patch-1.17-1.31.zip",
+      "mirror": "https://e.pcloud.link/publink/show?code=XZglb57ZiXMTD8YN2pXJAqVcGDFJTpWrWdvG5PaXhDmydwFCwgVk",
+      "sha256": "286d5f13165affc059ab890af86c6af5ad0e60dcc4ca785c3db165dbe5b6a475",
+      "tailleOctets": 1950624,
+      "launcherVersion": "1.0.20",
       "requiresLauncherUpdate": false,
       "dbSchemaVersion": 11,
       "minLauncherVersion": "1.0.19"
     },
     {
       "from": "1.16.3",
-      "to": "1.30",
-      "url": "https://raw.githubusercontent.com/Kalimoucho08/calulis-releases/main/patches/patch-1.16.3-1.30.zip",
-      "mirror": "https://e.pcloud.link/publink/show?code=XZ65lX7ZNAQBLE5L5G59QQFXB8kXnSTeT3Jk",
-      "sha256": "05e9102fcbed683a36aca5ae3b87c2908ce98ea1af3cd9399b406c219db80ad0",
-      "tailleOctets": 1933342,
-      "launcherVersion": "1.0.19",
+      "to": "1.31",
+      "url": "https://raw.githubusercontent.com/Kalimoucho08/calulis-releases/main/patches/patch-1.16.3-1.31.zip",
+      "mirror": "https://e.pcloud.link/publink/show?code=XZPlb57Zp4nRtt5Jm2zekmzvia9YDSoPf6vbOsqGhi3ERgV0R0mj",
+      "sha256": "cb542bdaecffb42aa842810ade97b01423f5340078518d9751ddbf01931fe270",
+      "tailleOctets": 1956188,
+      "launcherVersion": "1.0.20",
       "requiresLauncherUpdate": false,
       "dbSchemaVersion": 11,
       "minLauncherVersion": "1.0.19"
@@ -59,9 +71,9 @@
     "tailleOctets": 62002938
   },
   "full": {
-    "version": "1.30",
-    "url": "https://e.pcloud.link/publink/show?code=XZD5lX7Zdt4Dhk6ogWYEuwmhQ6jM9zTcIdhk",
-    "mirror": "https://e.pcloud.link/publink/show?code=XZD5lX7Zdt4Dhk6ogWYEuwmhQ6jM9zTcIdhk",
-    "sha256": "fa6b1d918a48e302c5575e6f756ff4e9544e550ca607a78e7f1fdef7c5bd2ccb"
+    "version": "1.31",
+    "url": "https://e.pcloud.link/publink/show?code=XZ7Kb57ZPDFEerX5jMHX5ObUdgWdshzeeXlQjpFY4p1oY1unxNfz",
+    "mirror": "https://e.pcloud.link/publink/show?code=XZ7Kb57ZPDFEerX5jMHX5ObUdgWdshzeeXlQjpFY4p1oY1unxNfz",
+    "sha256": "fe0d2424b2fd9449d27ec4d78db39c735a3984bce164b8851083d178cc99d833"
   }
 }
